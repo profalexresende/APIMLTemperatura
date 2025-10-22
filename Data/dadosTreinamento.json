@@ -1,0 +1,1095 @@
+[
+  {
+    "Ano": 2020,
+    "Mes": "Janeiro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 30.5
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Fevereiro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 31.2
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Março",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 29.4
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Abril",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 27.0
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Maio",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 25.0
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Junho",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 23.8
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Julho",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 23.1
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Agosto",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 24.5
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Setembro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 26.2
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Outubro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 27.8
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Novembro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 29.1
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Dezembro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 30.3
+  },
+
+  {
+    "Ano": 2021,
+    "Mes": "Janeiro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 31.0
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Fevereiro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 31.5
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Março",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 29.8
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Abril",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 27.3
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Maio",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 25.2
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Junho",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 24.1
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Julho",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 22.8
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Agosto",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 24.2
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Setembro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 26.5
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Outubro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 28.0
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Novembro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 29.5
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Dezembro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 30.7
+  },
+
+  {
+    "Ano": 2022,
+    "Mes": "Janeiro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 32.0
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Fevereiro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 33.0
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Março",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 30.2
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Abril",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 27.5
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Maio",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 25.5
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Junho",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 23.9
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Julho",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 23.5
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Agosto",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 25.1
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Setembro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 26.8
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Outubro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 28.5
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Novembro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 30.0
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Dezembro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 31.8
+  },
+
+  {
+    "Ano": 2023,
+    "Mes": "Janeiro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 31.5
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Fevereiro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 32.1
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Março",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 30.0
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Abril",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 27.1
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Maio",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 25.6
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Junho",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 24.0
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Julho",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 22.9
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Agosto",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 24.7
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Setembro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 26.3
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Outubro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 27.9
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Novembro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 29.7
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Dezembro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 31.2
+  },
+
+  {
+    "Ano": 2024,
+    "Mes": "Janeiro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 33.5
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Fevereiro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 34.2
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Março",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 31.0
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Abril",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 28.2
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Maio",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 26.0
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Junho",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 24.2
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Julho",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 23.1
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Agosto",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 24.9
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Setembro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 26.5
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Outubro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 28.3
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Novembro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 29.8
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Dezembro",
+    "Cidade": "Rio de Janeiro",
+    "TemperaturaMedia": 31.7
+  },
+
+  {
+    "Ano": 2020,
+    "Mes": "Janeiro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 27.2
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Fevereiro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 27.9
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Março",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 26.3
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Abril",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 23.9
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Maio",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 21.0
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Junho",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 19.5
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Julho",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 18.8
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Agosto",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 20.5
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Setembro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 22.1
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Outubro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 24.5
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Novembro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 25.7
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Dezembro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 26.8
+  },
+
+  {
+    "Ano": 2021,
+    "Mes": "Janeiro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 28.0
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Fevereiro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 28.4
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Março",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 26.7
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Abril",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 23.8
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Maio",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 21.4
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Junho",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 19.8
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Julho",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 18.6
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Agosto",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 20.3
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Setembro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 22.5
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Outubro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 24.3
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Novembro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 25.9
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Dezembro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 27.0
+  },
+
+  {
+    "Ano": 2022,
+    "Mes": "Janeiro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 28.3
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Fevereiro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 29.0
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Março",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 26.9
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Abril",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 24.0
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Maio",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 21.5
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Junho",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 19.3
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Julho",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 18.7
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Agosto",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 20.1
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Setembro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 22.3
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Outubro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 24.8
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Novembro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 26.2
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Dezembro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 27.5
+  },
+
+  {
+    "Ano": 2023,
+    "Mes": "Janeiro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 28.9
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Fevereiro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 29.3
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Março",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 27.0
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Abril",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 24.4
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Maio",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 21.6
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Junho",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 19.7
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Julho",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 19.0
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Agosto",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 20.8
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Setembro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 22.7
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Outubro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 24.9
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Novembro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 26.4
+  },
+  {
+    "Ano": 2023,
+    "Mes": "Dezembro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 27.8
+  },
+
+  {
+    "Ano": 2024,
+    "Mes": "Janeiro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 29.1
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Fevereiro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 29.8
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Março",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 27.1
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Abril",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 24.7
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Maio",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 21.9
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Junho",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 20.1
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Julho",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 19.4
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Agosto",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 21.0
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Setembro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 22.9
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Outubro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 25.0
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Novembro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 26.6
+  },
+  {
+    "Ano": 2024,
+    "Mes": "Dezembro",
+    "Cidade": "São Paulo",
+    "TemperaturaMedia": 27.9
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Janeiro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 25.8
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Fevereiro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 26.1
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Março",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 25.0
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Abril",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 21.5
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Maio",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 17.6
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Junho",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 13.0
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Julho",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 12.5
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Agosto",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 14.0
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Setembro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 16.5
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Outubro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 20.0
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Novembro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 22.5
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Dezembro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 24.8
+  },
+
+  {
+    "Ano": 2021,
+    "Mes": "Janeiro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 26.2
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Fevereiro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 26.5
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Março",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 24.8
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Abril",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 22.0
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Maio",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 18.2
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Junho",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 13.5
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Julho",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 12.0
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Agosto",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 13.8
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Setembro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 16.2
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Outubro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 20.2
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Novembro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 23.0
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Dezembro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 25.4
+  },
+
+  {
+    "Ano": 2022,
+    "Mes": "Janeiro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 26.5
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Fevereiro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 26.8
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Março",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 25.2
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Abril",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 21.9
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Maio",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 17.8
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Junho",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 13.3
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Julho",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 12.1
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Agosto",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 14.5
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Setembro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 16.7
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Outubro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 19.8
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Novembro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 22.2
+  },
+  {
+    "Ano": 2022,
+    "Mes": "Dezembro",
+    "Cidade": "Porto Alegre",
+    "TemperaturaMedia": 24.9
+  },
+
+  {
+    "Ano": 2020,
+    "Mes": "Janeiro",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 28.3
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Fevereiro",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 28.6
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Março",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 28.1
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Abril",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 27.5
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Maio",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 26.8
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Junho",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 25.9
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Julho",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 25.5
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Agosto",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 25.7
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Setembro",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 26.2
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Outubro",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 27.0
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Novembro",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 27.6
+  },
+  {
+    "Ano": 2020,
+    "Mes": "Dezembro",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 28.0
+  },
+
+  {
+    "Ano": 2021,
+    "Mes": "Janeiro",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 28.6
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Fevereiro",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 28.9
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Março",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 28.2
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Abril",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 27.8
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Maio",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 27.1
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Junho",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 26.5
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Julho",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 26.3
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Agosto",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 26.6
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Setembro",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 27.2
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Outubro",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 27.7
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Novembro",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 28.2
+  },
+  {
+    "Ano": 2021,
+    "Mes": "Dezembro",
+    "Cidade": "Natal",
+    "TemperaturaMedia": 28.4
+  }
+]
